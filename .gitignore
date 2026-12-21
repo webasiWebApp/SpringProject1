@@ -31,3 +31,5 @@ build/
 
 ### VS Code ###
 .gitignore
+config.bat
+node_modules
